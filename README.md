@@ -49,7 +49,35 @@ Application de bureau moderne et élégante pour télécharger des vidéos YouTu
 - **Qualité par Défaut**: Préférence de qualité persistante
 - **Gestion du Mot de Passe**: Changement et mise à jour des identifiants
 
-## 🚀 Installation
+## 📥 Téléchargements (Releases)
+
+### Versions Compilées Disponibles
+
+Vous pouvez télécharger les versions précompilées de l'application depuis la section [Releases](https://github.com/DOWOU-Issa/neontube/releases) :
+
+#### 🖥️ Windows (EXE)
+- **Fichier**: `NeonTube-Setup.exe` ou `NeonTube-portable.exe`
+- **Taille**: ~80-120 MB
+- **Installation**: 
+  - Exécutez simplement le fichier `.exe`
+  - Aucune installation de Python requise
+  - FFmpeg inclus (optionnel selon la version)
+- **Compatibilité**: Windows 10/11
+
+#### 📱 Android (APK)
+- **Fichier**: `NeonTube-vX.X.X.apk`
+- **Taille**: ~25-40 MB
+- **Installation**:
+  - Téléchargez le fichier APK
+  - Activez "Installation depuis sources inconnues" dans les paramètres Android
+  - Installez le fichier APK
+- **Compatibilité**: Android 7.0+ (API 24+)
+
+### Compilation depuis le Code Source
+
+Si vous préférez compiler l'application vous-même, suivez les instructions ci-dessous.
+
+## 🚀 Installation depuis le Code Source
 
 ### Prérequis
 - Python 3.8 ou supérieur
@@ -72,13 +100,23 @@ python youtube.py
 
 ## 📦 Construction de l'Exécutable
 
-Pour créer un fichier .exe autonome avec PyInstaller :
+### Windows (EXE)
+Pour créer un fichier .exe autonome avec PyInstaller, vous pouvez utiliser le script PowerShell inclus :
 
+```powershell
+.\build_exe.ps1
+```
+
+Ou manuellement :
 ```bash
-pyinstaller youtube_app.spec
+pip install pyinstaller
+pyinstaller --onefile --windowed --name "NeonTube" --add-data "assets;assets" --hidden-import PyQt5.QtCore --hidden-import PyQt5.QtGui --hidden-import PyQt5.QtWidgets --hidden-import yt_dlp youtube.py
 ```
 
 L'exécutable sera généré dans le dossier `dist/`.
+
+### Android (APK)
+Pour créer l'APK Android, consultez le guide détaillé dans `android_build/QUICK_START.md` ou utilisez Android Studio avec le projet dans `android_build/`.
 
 ## 🎨 Personnalisation
 
