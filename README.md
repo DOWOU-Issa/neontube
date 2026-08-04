@@ -56,19 +56,20 @@ Application de bureau moderne et élégante pour télécharger des vidéos YouTu
 Vous pouvez télécharger les versions précompilées de l'application depuis la section [Releases](https://github.com/DOWOU-Issa/neontube/releases) :
 
 #### 🖥️ Windows (EXE)
-- **Fichier**: `NeonTube-Setup.exe` ou `NeonTube-portable.exe`
+- **[📥 Télécharger NeonTube.exe](https://github.com/DOWOU-Issa/neontube/releases/download/v2.10.2/NeonTube.exe)**
 - **Taille**: ~80-120 MB
 - **Installation**: 
+  - Cliquez sur le lien ci-dessus pour télécharger
   - Exécutez simplement le fichier `.exe`
   - Aucune installation de Python requise
   - FFmpeg inclus (optionnel selon la version)
 - **Compatibilité**: Windows 10/11
 
 #### 📱 Android (APK)
-- **Fichier**: `NeonTube-vX.X.X.apk`
+- **[📥 Télécharger app-debug.apk](https://github.com/DOWOU-Issa/neontube/releases/download/v2.10.2/app-debug.apk)**
 - **Taille**: ~25-40 MB
 - **Installation**:
-  - Téléchargez le fichier APK
+  - Cliquez sur le lien ci-dessus pour télécharger
   - Activez "Installation depuis sources inconnues" dans les paramètres Android
   - Installez le fichier APK
 - **Compatibilité**: Android 7.0+ (API 24+)
