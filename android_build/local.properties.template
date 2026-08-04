@@ -1,0 +1,10 @@
+# Ce fichier est un template pour local.properties
+# Copiez-le en local.properties et configurez votre SDK Android
+
+## Exemple de configuration:
+# sdk.dir=C\:\\Users\\VotreNom\\AppData\\Local\\Android\\Sdk
+
+## Pour trouver votre SDK Android:
+# 1. Ouvrez Android Studio
+# 2. File > Settings > Appearance & Behavior > System Settings > Android SDK
+# 3. Copiez le chemin affiché sous "Android SDK Location"

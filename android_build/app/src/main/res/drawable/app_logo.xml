@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background circle with gradient effect -->
+    <path
+        android:fillColor="#070914"
+        android:pathData="M60,10 C32.4,10 10,32.4 10,60 C10,87.6 32.4,110 60,110 C87.6,110 110,87.6 110,60 C110,32.4 87.6,10 60,10 Z" />
+    
+    <!-- Outer glow ring -->
+    <path
+        android:fillColor="#00e5ff"
+        android:fillAlpha="0.4"
+        android:pathData="M60,6 C31.3,6 8,29.3 8,58 C8,86.7 31.3,110 60,110 C88.7,110 112,86.7 112,58 C112,29.3 88.7,6 60,6 Z M60,10 C86.5,10 108,31.5 108,58 C108,84.5 86.5,106 60,106 C33.5,106 12,84.5 12,58 C12,31.5 33.5,10 60,10 Z" />
+    
+    <!-- Inner rounded rectangle with neon border -->
+    <path
+        android:fillColor="#0a1021"
+        android:strokeColor="#00e5ff"
+        android:strokeWidth="3"
+        android:pathData="M25,25 L95,25 Q100,25 100,30 L100,90 Q100,95 95,95 L25,95 Q20,95 20,90 L20,30 Q20,25 25,25 Z"
+        android:strokeLineJoin="round" />
+    
+    <!-- Play triangle -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M45,40 L45,80 L80,60 Z" />
+    
+    <!-- Progress bar at bottom -->
+    <path
+        android:fillColor="#ff2bd6"
+        android:pathData="M35,85 L85,85 L85,90 L35,90 Z" />
+    
+    <!-- Decorative neon dots -->
+    <path
+        android:fillColor="#00e5ff"
+        android:pathData="M30,30m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#00e5ff"
+        android:pathData="M90,30m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#ff2bd6"
+        android:pathData="M30,90m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#ff2bd6"
+        android:pathData="M90,90m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    
+    <!-- Small accent lines -->
+    <path
+        android:fillColor="#7c3aed"
+        android:fillAlpha="0.6"
+        android:pathData="M40,95 L40,98 M80,95 L80,98 M60,95 L60,98" />
+</vector>

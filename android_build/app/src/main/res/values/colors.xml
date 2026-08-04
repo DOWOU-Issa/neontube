@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neon_blue">#00e5ff</color>
+    <color name="neon_blue_dark">#0066ff</color>
+    <color name="background_dark">#0a0e1a</color>
+    <color name="background_card">#151b2b</color>
+    <color name="text_primary">#ffffff</color>
+    <color name="text_secondary">#7a8ba8</color>
+    <color name="accent_purple">#9d4edd</color>
+    <color name="accent_pink">#ff6b6b</color>
+</resources>

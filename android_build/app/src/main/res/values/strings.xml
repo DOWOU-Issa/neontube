@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeonTube</string>
+    <string name="url_hint">URL YouTube</string>
+    <string name="download">Télécharger</string>
+    <string name="paste">Coller</string>
+    <string name="quality">Qualité</string>
+    <string name="subtitle">Sous-titres</string>
+    <string name="format">Format</string>
+    <string name="downloading">Téléchargement en cours…</string>
+    <string name="download_complete">Téléchargement terminé</string>
+    <string name="download_error">Erreur de téléchargement</string>
+</resources>

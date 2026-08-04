@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="quality_options">
+        <item>Meilleure</item>
+        <item>1080p</item>
+        <item>720p</item>
+        <item>480p</item>
+        <item>360p</item>
+        <item>Audio</item>
+    </string-array>
+    
+    <string-array name="subtitle_options">
+        <item>Aucun</item>
+        <item>Français</item>
+        <item>Anglais</item>
+        <item>Espagnol</item>
+        <item>Allemand</item>
+        <item>Italien</item>
+        <item>Portugais</item>
+    </string-array>
+    
+    <string-array name="format_options">
+        <item>MP4 (Original)</item>
+        <item>MKV</item>
+        <item>WebM</item>
+        <item>MP3</item>
+    </string-array>
+</resources>
