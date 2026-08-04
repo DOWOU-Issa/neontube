@@ -101,13 +101,8 @@ python youtube.py
 ## 📦 Construction de l'Exécutable
 
 ### Windows (EXE)
-Pour créer un fichier .exe autonome avec PyInstaller, vous pouvez utiliser le script PowerShell inclus :
+Pour créer un fichier .exe autonome avec PyInstaller :
 
-```powershell
-.\build_exe.ps1
-```
-
-Ou manuellement :
 ```bash
 pip install pyinstaller
 pyinstaller --onefile --windowed --name "NeonTube" --add-data "assets;assets" --hidden-import PyQt5.QtCore --hidden-import PyQt5.QtGui --hidden-import PyQt5.QtWidgets --hidden-import yt_dlp youtube.py
@@ -116,7 +111,7 @@ pyinstaller --onefile --windowed --name "NeonTube" --add-data "assets;assets" --
 L'exécutable sera généré dans le dossier `dist/`.
 
 ### Android (APK)
-Pour créer l'APK Android, consultez le guide détaillé dans `android_build/QUICK_START.md` ou utilisez Android Studio avec le projet dans `android_build/`.
+Pour créer l'APK Android, utilisez Android Studio avec le projet dans `android_build/`.
 
 ## 🎨 Personnalisation
 
@@ -147,9 +142,8 @@ Les assets de l'application sont stockés dans le dossier `assets/` :
 YoutubeDownload/
 ├── youtube.py              # Application principale
 ├── requirements.txt        # Dépendances Python
-├── youtube_app.spec        # Configuration PyInstaller
-├── AGENT_PROMPT.md         # Spécifications de l'agent
 ├── README.md              # Documentation (ce fichier)
+├── .gitignore             # Configuration Git
 ├── assets/                # Images et icônes
 │   ├── neontube_logo.png
 │   └── neontube_logo.ico
@@ -159,8 +153,12 @@ YoutubeDownload/
 │   ├── security.json      # Données de sécurité
 │   └── thumbnails/        # Miniatures des vidéos
 ├── downloads/             # Vidéos téléchargées
-├── build/                 # Fichiers de construction PyInstaller
-└── dist/                  # Exécutable final
+├── android_build/         # Projet Android Studio
+│   ├── app/               # Application Android
+│   ├── build.gradle       # Configuration Gradle
+│   └── gradlew            # Script Gradle
+└── mobile_apk/            # Version mobile alternative
+    └── main.py            # Script principal mobile
 ```
 
 ## 🔧 Configuration
@@ -191,7 +189,7 @@ L'application a été testée avec :
 
 ## 📱 Version Mobile
 
-Une version APK Android est disponible dans le dossier `mobile_apk/` avec Buildozer. Consultez `README_APK.md` pour plus d'informations sur la compilation mobile.
+Une version APK Android est disponible dans le dossier `android_build/` pour compilation avec Android Studio.
 
 ## 🤝 Contribution
 
@@ -242,14 +240,13 @@ Ce projet est fourni à des fins éducatives et personnelles. Respectez les cond
 ### 📱 Version Android
 
 Une version Android est disponible dans le dossier `android_build/` !
-- Utilise Chaquopy pour intégrer Python dans Android
 - Compatible Android 7.0+ (API 24+)
 - **Interface corrigée** : ScrollView pour le défilement
 - **Navigation ajoutée** : BottomNavigationView avec Galerie/Paramètres
 - Supporte le téléchargement YouTube, sous-titres et conversion de formats
 - Interface Material Design avec thème néon
 
-Voir `android_build/QUICK_START.md` pour compiler l'APK.
+Utilisez Android Studio pour compiler l'APK.
 
 ## 💡 Notes d'Utilisation
 
