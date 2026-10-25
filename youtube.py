@@ -562,7 +562,6 @@ class DownloadThread(QThread):
                 "retries": 15,
                 "fragment_retries": 15,
                 "socket_timeout": 60,
-                "nocheckcertificate": True,
                 "progress_hooks": [self.progress_hook],
                 "quiet": True,
                 "no_warnings": True,

@@ -25,7 +25,7 @@ Application de bureau moderne et élégante pour télécharger des vidéos YouTu
 - **Progression en Temps Réel**: Barre de progression avec pourcentage et détails de vitesse
 - **Téléchargements par Lot**: Supporte les playlists
 - **Reprise Automatique**: Reprise des téléchargements interrompus avec 15 tentatives
-- **Contournement Anti-Bot**: Protection YouTube contournée avec user-agent réaliste
+- **Compatibilité**: client et user-agent configurés pour limiter les échecs de téléchargement
 
 ### Galerie de Vidéos
 - **Affichage en Grille**: Cartes visuelles avec miniatures
@@ -264,7 +264,7 @@ Utilisez Android Studio pour compiler l'APK.
 - **Mot de passe oublié**: Supprimez `app_data/security.json` pour réinitialiser
 - **Logs diagnostiques**: Consultez `app_data/neontube.log` pour les détails techniques
 - **Qualité floue**: Choisissez "Full HD 1080p" ou "Ultra HD 4K" pour la meilleure qualité
-- **Erreur bot YouTube**: L'application contournement automatiquement la protection
+- **Erreur bot YouTube**: mettez à jour yt-dlp (`pip install -U yt-dlp`) puis réessayez
 
 ---
 

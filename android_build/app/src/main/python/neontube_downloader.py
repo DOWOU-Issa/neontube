@@ -51,7 +51,6 @@ class NeonTubeDownloader:
                 "retries": 10,
                 "fragment_retries": 10,
                 "socket_timeout": 60,
-                "nocheckcertificate": True,
                 "quiet": True,
                 "no_warnings": True,
                 # Options pour contourner la protection YouTube
